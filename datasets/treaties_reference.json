@@ -1,0 +1,29 @@
+[
+  {
+    "treaty_id": "npt",
+    "name": "Treaty on the Non-Proliferation of Nuclear Weapons",
+    "signed_year": 1968,
+    "entered_into_force_year": 1970,
+    "parties_count": 191,
+    "summary": "Framework to prevent proliferation, promote peaceful nuclear use, and pursue disarmament.",
+    "official_url": "https://disarmament.unoda.org/wmd/nuclear/npt/"
+  },
+  {
+    "treaty_id": "ctbt",
+    "name": "Comprehensive Nuclear-Test-Ban Treaty",
+    "signed_year": 1996,
+    "entered_into_force_year": null,
+    "parties_count": 178,
+    "summary": "Bans all nuclear explosions, but has not yet entered into force.",
+    "official_url": "https://www.ctbto.org/"
+  },
+  {
+    "treaty_id": "tpnw",
+    "name": "Treaty on the Prohibition of Nuclear Weapons",
+    "signed_year": 2017,
+    "entered_into_force_year": 2021,
+    "parties_count": 70,
+    "summary": "First global treaty to comprehensively prohibit nuclear weapons.",
+    "official_url": "https://www.icanw.org/the_treaty"
+  }
+]

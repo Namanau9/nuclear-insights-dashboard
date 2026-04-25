@@ -1,0 +1,47 @@
+[
+  {
+    "id": "q1",
+    "question": "Which treaty is considered the cornerstone of global nuclear non-proliferation?",
+    "options": [
+      "START I",
+      "Non-Proliferation Treaty (NPT)",
+      "Comprehensive Nuclear-Test-Ban Treaty (CTBT)",
+      "INF Treaty"
+    ],
+    "answer_index": 1,
+    "explanation": "The NPT aims to prevent the spread of nuclear weapons and technology while promoting peaceful nuclear cooperation.",
+    "difficulty": "easy",
+    "topic": "treaties",
+    "source_url": "https://disarmament.unoda.org/wmd/nuclear/npt/"
+  },
+  {
+    "id": "q2",
+    "question": "Approximately how many countries possess nuclear weapons as of 2023?",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "12"
+    ],
+    "answer_index": 2,
+    "explanation": "Nine states are generally recognized as possessing nuclear weapons.",
+    "difficulty": "easy",
+    "topic": "arsenals",
+    "source_url": "https://www.sipri.org/"
+  },
+  {
+    "id": "q3",
+    "question": "What is deterrence theory primarily based on?",
+    "options": [
+      "First-strike capability",
+      "Mutually Assured Destruction (MAD)",
+      "Complete disarmament",
+      "Economic sanctions"
+    ],
+    "answer_index": 1,
+    "explanation": "Deterrence relies on the threat of unacceptable retaliation to prevent attack.",
+    "difficulty": "medium",
+    "topic": "doctrine",
+    "source_url": "https://www.britannica.com/topic/deterrence"
+  }
+]

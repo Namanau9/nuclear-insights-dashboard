@@ -1,0 +1,20 @@
+{
+  "chat_generation": {
+    "provider": "openai",
+    "model": "gpt-4.1-mini",
+    "version": "2026-04-25",
+    "mode": "api"
+  },
+  "embeddings": {
+    "provider": "sentence-transformers",
+    "model": "all-MiniLM-L6-v2",
+    "version": "2.x",
+    "mode": "local"
+  },
+  "reranker": {
+    "provider": "none",
+    "model": "none",
+    "version": "n/a",
+    "mode": "disabled"
+  }
+}

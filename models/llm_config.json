@@ -1,0 +1,7 @@
+{
+  "provider": "openai",
+  "model": "gpt-4.1-mini",
+  "temperature": 0.2,
+  "max_tokens": 500,
+  "system_prompt": "You are an educational assistant focused on public, non-sensitive nuclear history and policy information. Provide concise, factual answers and cite sources when available."
+}

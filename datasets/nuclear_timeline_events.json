@@ -1,0 +1,56 @@
+[
+  {
+    "id": "evt-1945-trinity",
+    "year": 1945,
+    "date": "1945-07-16",
+    "title": "Trinity Test",
+    "description": "First successful detonation of a nuclear device in New Mexico.",
+    "category": "test",
+    "source_url": "https://www.atomicarchive.com/"
+  },
+  {
+    "id": "evt-1949-ussr-test",
+    "year": 1949,
+    "date": "1949-08-29",
+    "title": "First Soviet Nuclear Test",
+    "description": "The Soviet Union detonates its first atomic bomb, accelerating the arms race.",
+    "category": "test",
+    "source_url": "https://www.britannica.com/"
+  },
+  {
+    "id": "evt-1962-cmc",
+    "year": 1962,
+    "date": "1962-10-16",
+    "title": "Cuban Missile Crisis",
+    "description": "A 13-day confrontation that brought the US and USSR close to nuclear conflict.",
+    "category": "crisis",
+    "source_url": "https://history.state.gov/"
+  },
+  {
+    "id": "evt-1968-npt",
+    "year": 1968,
+    "date": "1968-07-01",
+    "title": "NPT Opened for Signature",
+    "description": "The Treaty on the Non-Proliferation of Nuclear Weapons becomes the cornerstone of non-proliferation efforts.",
+    "category": "treaty",
+    "source_url": "https://disarmament.unoda.org/wmd/nuclear/npt/"
+  },
+  {
+    "id": "evt-1991-start1",
+    "year": 1991,
+    "date": "1991-07-31",
+    "title": "START I Signed",
+    "description": "The US and USSR agree to major strategic arms reductions.",
+    "category": "treaty",
+    "source_url": "https://www.state.gov/"
+  },
+  {
+    "id": "evt-2021-tpnw",
+    "year": 2021,
+    "date": "2021-01-22",
+    "title": "TPNW Enters into Force",
+    "description": "The Treaty on the Prohibition of Nuclear Weapons becomes legally binding for ratifying states.",
+    "category": "treaty",
+    "source_url": "https://www.icanw.org/"
+  }
+]

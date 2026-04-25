@@ -1,0 +1,26 @@
+country,iso3,year,warheads_estimated,source,source_url,last_updated
+United States,USA,1945,6,FAS,https://fas.org/,2026-04-25
+United States,USA,1955,3057,FAS,https://fas.org/,2026-04-25
+United States,USA,1965,31139,FAS,https://fas.org/,2026-04-25
+United States,USA,1975,26675,FAS,https://fas.org/,2026-04-25
+United States,USA,1985,21392,FAS,https://fas.org/,2026-04-25
+United States,USA,1995,10904,FAS,https://fas.org/,2026-04-25
+United States,USA,2005,8360,FAS,https://fas.org/,2026-04-25
+United States,USA,2015,4717,FAS,https://fas.org/,2026-04-25
+United States,USA,2023,5244,FAS,https://fas.org/,2026-04-25
+Russia,RUS,1945,0,FAS,https://fas.org/,2026-04-25
+Russia,RUS,1955,200,FAS,https://fas.org/,2026-04-25
+Russia,RUS,1965,6129,FAS,https://fas.org/,2026-04-25
+Russia,RUS,1975,19443,FAS,https://fas.org/,2026-04-25
+Russia,RUS,1985,39197,FAS,https://fas.org/,2026-04-25
+Russia,RUS,1995,16000,FAS,https://fas.org/,2026-04-25
+Russia,RUS,2005,16000,FAS,https://fas.org/,2026-04-25
+Russia,RUS,2015,4500,FAS,https://fas.org/,2026-04-25
+Russia,RUS,2023,5889,FAS,https://fas.org/,2026-04-25
+China,CHN,2023,410,SIPRI,https://www.sipri.org/,2026-04-25
+France,FRA,2023,290,SIPRI,https://www.sipri.org/,2026-04-25
+United Kingdom,GBR,2023,225,SIPRI,https://www.sipri.org/,2026-04-25
+Pakistan,PAK,2023,170,SIPRI,https://www.sipri.org/,2026-04-25
+India,IND,2023,164,SIPRI,https://www.sipri.org/,2026-04-25
+Israel,ISR,2023,90,SIPRI,https://www.sipri.org/,2026-04-25
+North Korea,PRK,2023,30,SIPRI,https://www.sipri.org/,2026-04-25

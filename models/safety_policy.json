@@ -1,0 +1,16 @@
+{
+  "policy_name": "public-educational-only",
+  "allow_topics": [
+    "history",
+    "treaties",
+    "geopolitics",
+    "public arsenal estimates"
+  ],
+  "deny_topics": [
+    "weapon design",
+    "enrichment instructions",
+    "targeting strategy",
+    "operational tactics"
+  ],
+  "refusal_message": "I can only provide public educational information about nuclear history, treaties, and policy."
+}

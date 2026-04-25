@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-04-25T00:00:00+00:00",
+  "chunk_size": 700,
+  "chunk_overlap": 120,
+  "chunk_count": 2,
+  "chunks": [
+    {
+      "chunk_id": "chunk-1",
+      "source": "npt_overview.md",
+      "source_path": "datasets/rag_corpus/npt_overview.md",
+      "text": "The Treaty on the Non-Proliferation of Nuclear Weapons (NPT) is built on three pillars: non-proliferation, disarmament, and peaceful use of nuclear energy.",
+      "tokens": [
+        "the",
+        "treaty",
+        "on",
+        "non",
+        "proliferation",
+        "of",
+        "nuclear",
+        "weapons",
+        "npt",
+        "is",
+        "built",
+        "three",
+        "pillars",
+        "disarmament",
+        "and",
+        "peaceful",
+        "use",
+        "energy"
+      ]
+    },
+    {
+      "chunk_id": "chunk-2",
+      "source": "deterrence_basics.md",
+      "source_path": "datasets/rag_corpus/deterrence_basics.md",
+      "text": "Nuclear deterrence is the strategic concept that the threat of unacceptable retaliation can prevent adversaries from initiating conflict.",
+      "tokens": [
+        "nuclear",
+        "deterrence",
+        "is",
+        "the",
+        "strategic",
+        "concept",
+        "that",
+        "threat",
+        "of",
+        "unacceptable",
+        "retaliation",
+        "can",
+        "prevent",
+        "adversaries",
+        "from",
+        "initiating",
+        "conflict"
+      ]
+    }
+  ]
+}
